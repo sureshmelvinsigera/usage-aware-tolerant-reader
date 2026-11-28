@@ -1,0 +1,13 @@
+{
+  "consumer" : "FleetConsumer",
+  "listener" : "onReading",
+  "subject" : "readings-value",
+  "payloadType" : "bench.telemetry.DeviceReading",
+  "reads" : [ "labels", "measurements.*" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 1,
+  "schemaPaths" : [ "deviceId", "firmware", "sensor", "sensor.type", "sensor.unit", "sensor.model", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "battery", "battery.level", "battery.charging", "geo", "geo.lat", "geo.lon", "geo.altitude", "labels", "severity", "timestamp", "rawPayload" ]
+}

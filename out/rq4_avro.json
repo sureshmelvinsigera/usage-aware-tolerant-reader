@@ -1,0 +1,182 @@
+[
+  {
+    "consumer": "AnalyticsConsumer",
+    "pathsProjected": 27,
+    "pathsTotal": 27,
+    "avgRecordBytes": 266.9,
+    "speedups": [
+      1.0251185049169325,
+      0.9860909813564966,
+      1.0259043836502841
+    ],
+    "median": 1.0251185049169325
+  },
+  {
+    "consumer": "BillingConsumer",
+    "pathsProjected": 16,
+    "pathsTotal": 27,
+    "avgRecordBytes": 266.9,
+    "speedups": [
+      1.4239123794708846,
+      1.482452900591008,
+      1.4654588791903669
+    ],
+    "median": 1.4654588791903669
+  },
+  {
+    "consumer": "NotificationConsumer",
+    "pathsProjected": 11,
+    "pathsTotal": 27,
+    "avgRecordBytes": 266.9,
+    "speedups": [
+      1.1506921788656712,
+      1.1461211083582004,
+      1.186465764985411
+    ],
+    "median": 1.1506921788656712
+  },
+  {
+    "consumer": "ShippingConsumer",
+    "pathsProjected": 11,
+    "pathsTotal": 27,
+    "avgRecordBytes": 266.9,
+    "speedups": [
+      1.5563593531911406,
+      1.4448980830628675,
+      1.4926915339103806
+    ],
+    "median": 1.4926915339103806
+  },
+  {
+    "consumer": "FraudConsumer",
+    "pathsProjected": 10,
+    "pathsTotal": 24,
+    "avgRecordBytes": 183.0,
+    "speedups": [
+      1.7756752741027815,
+      1.6155847325783674,
+      1.6814488321639822
+    ],
+    "median": 1.6814488321639822
+  },
+  {
+    "consumer": "LedgerConsumer",
+    "pathsProjected": 10,
+    "pathsTotal": 24,
+    "avgRecordBytes": 183.0,
+    "speedups": [
+      1.7089657632394648,
+      1.6832566339820096,
+      1.6835139628309281
+    ],
+    "median": 1.6835139628309281
+  },
+  {
+    "consumer": "PaymentAuditConsumer",
+    "pathsProjected": 14,
+    "pathsTotal": 24,
+    "avgRecordBytes": 183.0,
+    "speedups": [
+      1.2582541186805367,
+      1.2272024861839277,
+      1.252567097205056
+    ],
+    "median": 1.252567097205056
+  },
+  {
+    "consumer": "ExpiryConsumer",
+    "pathsProjected": 5,
+    "pathsTotal": 20,
+    "avgRecordBytes": 185.1,
+    "speedups": [
+      1.5133625881080734,
+      1.4470371348028825,
+      1.5610780245390228
+    ],
+    "median": 1.5133625881080734
+  },
+  {
+    "consumer": "InventoryAuditConsumer",
+    "pathsProjected": 10,
+    "pathsTotal": 20,
+    "avgRecordBytes": 185.1,
+    "speedups": [
+      1.7906896774657468,
+      1.7887411746107822,
+      1.863572121377535
+    ],
+    "median": 1.7906896774657468
+  },
+  {
+    "consumer": "ReorderConsumer",
+    "pathsProjected": 7,
+    "pathsTotal": 20,
+    "avgRecordBytes": 185.1,
+    "speedups": [
+      1.0723175748406788,
+      1.0499471849676942,
+      1.0115648147336442
+    ],
+    "median": 1.0499471849676942
+  },
+  {
+    "consumer": "StockLevelConsumer",
+    "pathsProjected": 5,
+    "pathsTotal": 20,
+    "avgRecordBytes": 185.1,
+    "speedups": [
+      1.5073949349475857,
+      1.5992750584957462,
+      1.5052066637512775
+    ],
+    "median": 1.5073949349475857
+  },
+  {
+    "consumer": "AlertConsumer",
+    "pathsProjected": 7,
+    "pathsTotal": 22,
+    "avgRecordBytes": 192.4,
+    "speedups": [
+      1.8372901639446444,
+      2.0184560471030655,
+      1.8555623889072905
+    ],
+    "median": 1.8555623889072905
+  },
+  {
+    "consumer": "FleetConsumer",
+    "pathsProjected": 6,
+    "pathsTotal": 22,
+    "avgRecordBytes": 192.4,
+    "speedups": [
+      1.0304508033424613,
+      1.06741653406716,
+      1.0530325627928758
+    ],
+    "median": 1.0530325627928758
+  },
+  {
+    "consumer": "RawArchiveConsumer",
+    "pathsProjected": 22,
+    "pathsTotal": 22,
+    "avgRecordBytes": 192.4,
+    "speedups": [
+      1.0039037661125694,
+      0.9973880729799487,
+      0.9924110764932659
+    ],
+    "median": 0.9973880729799487
+  },
+  {
+    "consumer": "TimeSeriesConsumer",
+    "pathsProjected": 9,
+    "pathsTotal": 22,
+    "avgRecordBytes": 192.4,
+    "speedups": [
+      1.3683441629353443,
+      1.3042383167956135,
+      1.3110332429799896
+    ],
+    "median": 1.3110332429799896
+  }
+]

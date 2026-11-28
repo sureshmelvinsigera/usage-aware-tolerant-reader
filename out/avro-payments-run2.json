@@ -1,0 +1,31 @@
+[ {
+  "payload" : "PaymentCaptured",
+  "consumer" : "FraudConsumer",
+  "pathsTotal" : 24,
+  "pathsProjected" : 10,
+  "records" : 20000,
+  "avgRecordBytes" : 183.02035,
+  "fullRecordsPerSec" : 740559.5779254742,
+  "projectedRecordsPerSec" : 1163373.8049751564,
+  "speedup" : 1.6155847325783674
+}, {
+  "payload" : "PaymentCaptured",
+  "consumer" : "LedgerConsumer",
+  "pathsTotal" : 24,
+  "pathsProjected" : 10,
+  "records" : 20000,
+  "avgRecordBytes" : 183.02035,
+  "fullRecordsPerSec" : 931509.8531153345,
+  "projectedRecordsPerSec" : 1676130.097195432,
+  "speedup" : 1.6832566339820096
+}, {
+  "payload" : "PaymentCaptured",
+  "consumer" : "PaymentAuditConsumer",
+  "pathsTotal" : 24,
+  "pathsProjected" : 14,
+  "records" : 20000,
+  "avgRecordBytes" : 183.02035,
+  "fullRecordsPerSec" : 1397295.8552502098,
+  "projectedRecordsPerSec" : 1678086.182982377,
+  "speedup" : 1.2272024861839277
+} ]

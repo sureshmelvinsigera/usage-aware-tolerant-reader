@@ -1,0 +1,13 @@
+{
+  "consumer" : "LedgerConsumer",
+  "listener" : "onPayment",
+  "subject" : "payments-value",
+  "payloadType" : "bench.payments.PaymentCaptured",
+  "reads" : [ "amount.currency", "amount.value", "fees", "fees.[].amount.value", "fees.[].type", "paymentId", "status" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 2,
+  "schemaPaths" : [ "paymentId", "orderId", "amount", "amount.value", "amount.currency", "method", "card", "card.brand", "card.last4", "card.country", "card.expMonth", "card.expYear", "status", "fees", "fees.[]", "fees.[].type", "fees.[].amount", "fees.[].amount.value", "fees.[].amount.currency", "metadata", "merchantId", "risk", "risk.score", "risk.reason" ]
+}

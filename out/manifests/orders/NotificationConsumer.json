@@ -1,0 +1,13 @@
+{
+  "consumer" : "NotificationConsumer",
+  "listener" : "onOrder",
+  "subject" : "orders-value",
+  "payloadType" : "bench.orders.OrderPlaced",
+  "reads" : [ "attributes", "channel", "customer.email", "customer.name", "items", "orderId", "total", "discount.*" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 3,
+  "schemaPaths" : [ "orderId", "customerId", "customer", "customer.id", "customer.name", "customer.email", "customer.address", "customer.address.street", "customer.address.city", "customer.address.zip", "customer.address.country", "customer.phone", "items", "items.[]", "items.[].sku", "items.[].quantity", "items.[].unitPrice", "items.[].description", "total", "currency", "channel", "discount", "discount.code", "discount.amount", "attributes", "legacyChannelCode", "placedAt" ]
+}

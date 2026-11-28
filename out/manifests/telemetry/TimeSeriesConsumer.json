@@ -1,0 +1,13 @@
+{
+  "consumer" : "TimeSeriesConsumer",
+  "listener" : "onReading",
+  "subject" : "readings-value",
+  "payloadType" : "bench.telemetry.DeviceReading",
+  "reads" : [ "deviceId", "measurements", "measurements.[].name", "measurements.[].quality", "measurements.[].value", "sensor.unit", "timestamp" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 2,
+  "schemaPaths" : [ "deviceId", "firmware", "sensor", "sensor.type", "sensor.unit", "sensor.model", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "battery", "battery.level", "battery.charging", "geo", "geo.lat", "geo.lon", "geo.altitude", "labels", "severity", "timestamp", "rawPayload" ]
+}

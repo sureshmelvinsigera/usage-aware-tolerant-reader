@@ -1,0 +1,41 @@
+[ {
+  "payload" : "OrderPlaced",
+  "consumer" : "AnalyticsConsumer",
+  "pathsTotal" : 27,
+  "pathsProjected" : 27,
+  "records" : 20000,
+  "avgRecordBytes" : 266.9298,
+  "fullRecordsPerSec" : 930603.0247110932,
+  "projectedRecordsPerSec" : 947023.3257527272,
+  "speedup" : 1.0259043836502841
+}, {
+  "payload" : "OrderPlaced",
+  "consumer" : "BillingConsumer",
+  "pathsTotal" : 27,
+  "pathsProjected" : 16,
+  "records" : 20000,
+  "avgRecordBytes" : 266.9298,
+  "fullRecordsPerSec" : 1268537.0526670578,
+  "projectedRecordsPerSec" : 1851012.2121456203,
+  "speedup" : 1.4654588791903669
+}, {
+  "payload" : "OrderPlaced",
+  "consumer" : "NotificationConsumer",
+  "pathsTotal" : 27,
+  "pathsProjected" : 11,
+  "records" : 20000,
+  "avgRecordBytes" : 266.9298,
+  "fullRecordsPerSec" : 1219564.1009599066,
+  "projectedRecordsPerSec" : 1494787.9732947159,
+  "speedup" : 1.186465764985411
+}, {
+  "payload" : "OrderPlaced",
+  "consumer" : "ShippingConsumer",
+  "pathsTotal" : 27,
+  "pathsProjected" : 11,
+  "records" : 20000,
+  "avgRecordBytes" : 266.9298,
+  "fullRecordsPerSec" : 1259682.867280065,
+  "projectedRecordsPerSec" : 1884949.4701595532,
+  "speedup" : 1.4926915339103806
+} ]

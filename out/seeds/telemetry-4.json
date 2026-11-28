@@ -1,0 +1,34 @@
+{
+  "AlertConsumer" : {
+    "G" : [ "deviceId", "sensor", "sensor.type", "sensor.model", "battery", "battery.level", "severity" ],
+    "mutants" : 52,
+    "mutantsChangingBehavior" : 14,
+    "events" : 40,
+    "baselineCalls" : 33,
+    "paths" : [ "deviceId", "firmware", "sensor", "sensor.type", "sensor.unit", "sensor.model", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "battery", "battery.level", "battery.charging", "geo", "geo.lat", "geo.lon", "geo.altitude", "labels", "severity", "timestamp", "rawPayload" ]
+  },
+  "FleetConsumer" : {
+    "G" : [ "measurements", "measurements.[]", "measurements.[].quality", "labels" ],
+    "mutants" : 52,
+    "mutantsChangingBehavior" : 11,
+    "events" : 40,
+    "baselineCalls" : 40,
+    "paths" : [ "deviceId", "firmware", "sensor", "sensor.type", "sensor.unit", "sensor.model", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "battery", "battery.level", "battery.charging", "geo", "geo.lat", "geo.lon", "geo.altitude", "labels", "severity", "timestamp", "rawPayload" ]
+  },
+  "RawArchiveConsumer" : {
+    "G" : [ "deviceId", "firmware", "sensor", "sensor.type", "sensor.unit", "sensor.model", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "battery", "battery.level", "battery.charging", "geo", "geo.lat", "geo.lon", "geo.altitude", "labels", "severity", "timestamp", "rawPayload" ],
+    "mutants" : 52,
+    "mutantsChangingBehavior" : 52,
+    "events" : 40,
+    "baselineCalls" : 40,
+    "paths" : [ "deviceId", "firmware", "sensor", "sensor.type", "sensor.unit", "sensor.model", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "battery", "battery.level", "battery.charging", "geo", "geo.lat", "geo.lon", "geo.altitude", "labels", "severity", "timestamp", "rawPayload" ]
+  },
+  "TimeSeriesConsumer" : {
+    "G" : [ "deviceId", "sensor", "sensor.unit", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "timestamp" ],
+    "mutants" : 52,
+    "mutantsChangingBehavior" : 18,
+    "events" : 40,
+    "baselineCalls" : 20,
+    "paths" : [ "deviceId", "firmware", "sensor", "sensor.type", "sensor.unit", "sensor.model", "measurements", "measurements.[]", "measurements.[].name", "measurements.[].value", "measurements.[].quality", "battery", "battery.level", "battery.charging", "geo", "geo.lat", "geo.lon", "geo.altitude", "labels", "severity", "timestamp", "rawPayload" ]
+  }
+}

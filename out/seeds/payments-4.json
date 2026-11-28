@@ -1,0 +1,26 @@
+{
+  "FraudConsumer" : {
+    "G" : [ "paymentId", "card", "card.country", "risk", "risk.score", "risk.reason" ],
+    "mutants" : 57,
+    "mutantsChangingBehavior" : 10,
+    "events" : 40,
+    "baselineCalls" : 10,
+    "paths" : [ "paymentId", "orderId", "amount", "amount.value", "amount.currency", "method", "card", "card.brand", "card.last4", "card.country", "card.expMonth", "card.expYear", "status", "fees", "fees.[]", "fees.[].type", "fees.[].amount", "fees.[].amount.value", "fees.[].amount.currency", "metadata", "merchantId", "risk", "risk.score", "risk.reason" ]
+  },
+  "LedgerConsumer" : {
+    "G" : [ "paymentId", "amount", "amount.value", "amount.currency", "status", "fees", "fees.[]", "fees.[].type", "fees.[].amount", "fees.[].amount.value" ],
+    "mutants" : 57,
+    "mutantsChangingBehavior" : 21,
+    "events" : 40,
+    "baselineCalls" : 48,
+    "paths" : [ "paymentId", "orderId", "amount", "amount.value", "amount.currency", "method", "card", "card.brand", "card.last4", "card.country", "card.expMonth", "card.expYear", "status", "fees", "fees.[]", "fees.[].type", "fees.[].amount", "fees.[].amount.value", "fees.[].amount.currency", "metadata", "merchantId", "risk", "risk.score", "risk.reason" ]
+  },
+  "PaymentAuditConsumer" : {
+    "G" : [ "paymentId", "method", "card", "card.brand", "card.last4", "card.country", "card.expMonth", "card.expYear", "fees", "fees.[]", "fees.[].amount", "fees.[].amount.value" ],
+    "mutants" : 57,
+    "mutantsChangingBehavior" : 25,
+    "events" : 40,
+    "baselineCalls" : 80,
+    "paths" : [ "paymentId", "orderId", "amount", "amount.value", "amount.currency", "method", "card", "card.brand", "card.last4", "card.country", "card.expMonth", "card.expYear", "status", "fees", "fees.[]", "fees.[].type", "fees.[].amount", "fees.[].amount.value", "fees.[].amount.currency", "metadata", "merchantId", "risk", "risk.score", "risk.reason" ]
+  }
+}

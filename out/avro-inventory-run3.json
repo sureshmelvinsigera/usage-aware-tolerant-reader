@@ -1,0 +1,41 @@
+[ {
+  "payload" : "StockAdjusted",
+  "consumer" : "ExpiryConsumer",
+  "pathsTotal" : 20,
+  "pathsProjected" : 5,
+  "records" : 20000,
+  "avgRecordBytes" : 185.1084,
+  "fullRecordsPerSec" : 1103672.3594086964,
+  "projectedRecordsPerSec" : 1845014.0248741102,
+  "speedup" : 1.5610780245390228
+}, {
+  "payload" : "StockAdjusted",
+  "consumer" : "InventoryAuditConsumer",
+  "pathsTotal" : 20,
+  "pathsProjected" : 10,
+  "records" : 20000,
+  "avgRecordBytes" : 185.1084,
+  "fullRecordsPerSec" : 983591.4326432161,
+  "projectedRecordsPerSec" : 1847206.1284388283,
+  "speedup" : 1.863572121377535
+}, {
+  "payload" : "StockAdjusted",
+  "consumer" : "ReorderConsumer",
+  "pathsTotal" : 20,
+  "pathsProjected" : 7,
+  "records" : 20000,
+  "avgRecordBytes" : 185.1084,
+  "fullRecordsPerSec" : 1585780.9995209356,
+  "projectedRecordsPerSec" : 1623449.2305621787,
+  "speedup" : 1.0115648147336442
+}, {
+  "payload" : "StockAdjusted",
+  "consumer" : "StockLevelConsumer",
+  "pathsTotal" : 20,
+  "pathsProjected" : 5,
+  "records" : 20000,
+  "avgRecordBytes" : 185.1084,
+  "fullRecordsPerSec" : 1652831.6394288274,
+  "projectedRecordsPerSec" : 2480308.8282128186,
+  "speedup" : 1.5052066637512775
+} ]

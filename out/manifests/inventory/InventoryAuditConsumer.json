@@ -1,0 +1,13 @@
+{
+  "consumer" : "InventoryAuditConsumer",
+  "listener" : "onAdjust",
+  "subject" : "stock-value",
+  "payloadType" : "bench.inventory.StockAdjusted",
+  "reads" : [ "operator", "sku", "location.*", "supplier.*" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 1,
+  "schemaPaths" : [ "sku", "warehouseId", "delta", "reason", "location", "location.aisle", "location.shelf", "location.bin", "lots", "lots.[]", "lots.[].lotId", "lots.[].quantity", "lots.[].expiry", "tags", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country", "manual" ]
+}

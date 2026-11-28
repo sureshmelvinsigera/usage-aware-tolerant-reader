@@ -1,0 +1,13 @@
+{
+  "consumer" : "ExpiryConsumer",
+  "listener" : "onAdjust",
+  "subject" : "stock-value",
+  "payloadType" : "bench.inventory.StockAdjusted",
+  "reads" : [ "lots", "lots.[].expiry", "lots.[].lotId", "warehouseId" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 2,
+  "schemaPaths" : [ "sku", "warehouseId", "delta", "reason", "location", "location.aisle", "location.shelf", "location.bin", "lots", "lots.[]", "lots.[].lotId", "lots.[].quantity", "lots.[].expiry", "tags", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country", "manual" ]
+}

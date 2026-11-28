@@ -1,0 +1,13 @@
+{
+  "consumer" : "StockLevelConsumer",
+  "listener" : "onAdjust",
+  "subject" : "stock-value",
+  "payloadType" : "bench.inventory.StockAdjusted",
+  "reads" : [ "delta", "manual", "reason", "sku", "warehouseId" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 3,
+  "schemaPaths" : [ "sku", "warehouseId", "delta", "reason", "location", "location.aisle", "location.shelf", "location.bin", "lots", "lots.[]", "lots.[].lotId", "lots.[].quantity", "lots.[].expiry", "tags", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country", "manual" ]
+}

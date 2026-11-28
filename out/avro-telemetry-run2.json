@@ -1,0 +1,41 @@
+[ {
+  "payload" : "DeviceReading",
+  "consumer" : "AlertConsumer",
+  "pathsTotal" : 22,
+  "pathsProjected" : 7,
+  "records" : 20000,
+  "avgRecordBytes" : 192.42855,
+  "fullRecordsPerSec" : 802244.616256717,
+  "projectedRecordsPerSec" : 1976896.7978818736,
+  "speedup" : 2.0184560471030655
+}, {
+  "payload" : "DeviceReading",
+  "consumer" : "FleetConsumer",
+  "pathsTotal" : 22,
+  "pathsProjected" : 6,
+  "records" : 20000,
+  "avgRecordBytes" : 192.42855,
+  "fullRecordsPerSec" : 1364156.8204669359,
+  "projectedRecordsPerSec" : 1459338.5591760692,
+  "speedup" : 1.06741653406716
+}, {
+  "payload" : "DeviceReading",
+  "consumer" : "RawArchiveConsumer",
+  "pathsTotal" : 22,
+  "pathsProjected" : 22,
+  "records" : 20000,
+  "avgRecordBytes" : 192.42855,
+  "fullRecordsPerSec" : 1473564.7276937114,
+  "projectedRecordsPerSec" : 1441868.5462865036,
+  "speedup" : 0.9973880729799487
+}, {
+  "payload" : "DeviceReading",
+  "consumer" : "TimeSeriesConsumer",
+  "pathsTotal" : 22,
+  "pathsProjected" : 9,
+  "records" : 20000,
+  "avgRecordBytes" : 192.42855,
+  "fullRecordsPerSec" : 1509964.9001109144,
+  "projectedRecordsPerSec" : 1982276.269645473,
+  "speedup" : 1.3042383167956135
+} ]

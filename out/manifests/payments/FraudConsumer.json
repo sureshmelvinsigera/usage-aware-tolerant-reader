@@ -1,0 +1,13 @@
+{
+  "consumer" : "FraudConsumer",
+  "listener" : "onPayment",
+  "subject" : "payments-value",
+  "payloadType" : "bench.payments.PaymentCaptured",
+  "reads" : [ "paymentId", "risk", "risk.reason", "risk.score", "card.*" ],
+  "source" : {
+    "static" : true,
+    "runtime" : false
+  },
+  "methodsAnalyzed" : 1,
+  "schemaPaths" : [ "paymentId", "orderId", "amount", "amount.value", "amount.currency", "method", "card", "card.brand", "card.last4", "card.country", "card.expMonth", "card.expYear", "status", "fees", "fees.[]", "fees.[].type", "fees.[].amount", "fees.[].amount.value", "fees.[].amount.currency", "metadata", "merchantId", "risk", "risk.score", "risk.reason" ]
+}

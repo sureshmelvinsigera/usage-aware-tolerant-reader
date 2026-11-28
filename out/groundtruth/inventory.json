@@ -1,0 +1,34 @@
+{
+  "ExpiryConsumer" : {
+    "G" : [ "warehouseId", "lots", "lots.[]", "lots.[].expiry" ],
+    "mutants" : 50,
+    "mutantsChangingBehavior" : 8,
+    "events" : 40,
+    "baselineCalls" : 40,
+    "paths" : [ "sku", "warehouseId", "delta", "reason", "location", "location.aisle", "location.shelf", "location.bin", "lots", "lots.[]", "lots.[].lotId", "lots.[].quantity", "lots.[].expiry", "tags", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country", "manual" ]
+  },
+  "InventoryAuditConsumer" : {
+    "G" : [ "sku", "location", "location.aisle", "location.shelf", "location.bin", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country" ],
+    "mutants" : 50,
+    "mutantsChangingBehavior" : 18,
+    "events" : 40,
+    "baselineCalls" : 40,
+    "paths" : [ "sku", "warehouseId", "delta", "reason", "location", "location.aisle", "location.shelf", "location.bin", "lots", "lots.[]", "lots.[].lotId", "lots.[].quantity", "lots.[].expiry", "tags", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country", "manual" ]
+  },
+  "ReorderConsumer" : {
+    "G" : [ "sku", "lots", "lots.[]", "lots.[].quantity", "tags", "supplier", "supplier.id" ],
+    "mutants" : 50,
+    "mutantsChangingBehavior" : 16,
+    "events" : 40,
+    "baselineCalls" : 15,
+    "paths" : [ "sku", "warehouseId", "delta", "reason", "location", "location.aisle", "location.shelf", "location.bin", "lots", "lots.[]", "lots.[].lotId", "lots.[].quantity", "lots.[].expiry", "tags", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country", "manual" ]
+  },
+  "StockLevelConsumer" : {
+    "G" : [ "sku", "warehouseId", "delta", "reason", "manual" ],
+    "mutants" : 50,
+    "mutantsChangingBehavior" : 13,
+    "events" : 40,
+    "baselineCalls" : 40,
+    "paths" : [ "sku", "warehouseId", "delta", "reason", "location", "location.aisle", "location.shelf", "location.bin", "lots", "lots.[]", "lots.[].lotId", "lots.[].quantity", "lots.[].expiry", "tags", "operator", "supplier", "supplier.id", "supplier.name", "supplier.country", "manual" ]
+  }
+}

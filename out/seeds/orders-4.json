@@ -1,0 +1,34 @@
+{
+  "AnalyticsConsumer" : {
+    "G" : [ "orderId", "customerId", "customer", "items", "total", "currency", "channel", "discount", "attributes", "legacyChannelCode" ],
+    "mutants" : 63,
+    "mutantsChangingBehavior" : 10,
+    "events" : 40,
+    "baselineCalls" : 40,
+    "paths" : [ "orderId", "customerId", "customer", "customer.id", "customer.name", "customer.email", "customer.address", "customer.address.street", "customer.address.city", "customer.address.zip", "customer.address.country", "customer.phone", "items", "items.[]", "items.[].sku", "items.[].quantity", "items.[].unitPrice", "items.[].description", "total", "currency", "channel", "discount", "discount.code", "discount.amount", "attributes", "legacyChannelCode", "placedAt" ]
+  },
+  "BillingConsumer" : {
+    "G" : [ "orderId", "customerId", "customer", "customer.id", "customer.name", "customer.email", "customer.address", "customer.address.street", "customer.address.city", "customer.address.zip", "customer.address.country", "customer.phone", "total", "currency", "discount" ],
+    "mutants" : 63,
+    "mutantsChangingBehavior" : 27,
+    "events" : 40,
+    "baselineCalls" : 120,
+    "paths" : [ "orderId", "customerId", "customer", "customer.id", "customer.name", "customer.email", "customer.address", "customer.address.street", "customer.address.city", "customer.address.zip", "customer.address.country", "customer.phone", "items", "items.[]", "items.[].sku", "items.[].quantity", "items.[].unitPrice", "items.[].description", "total", "currency", "channel", "discount", "discount.code", "discount.amount", "attributes", "legacyChannelCode", "placedAt" ]
+  },
+  "NotificationConsumer" : {
+    "G" : [ "orderId", "customer", "customer.name", "customer.email", "items", "total", "channel", "discount", "discount.code", "discount.amount", "attributes" ],
+    "mutants" : 63,
+    "mutantsChangingBehavior" : 27,
+    "events" : 40,
+    "baselineCalls" : 40,
+    "paths" : [ "orderId", "customerId", "customer", "customer.id", "customer.name", "customer.email", "customer.address", "customer.address.street", "customer.address.city", "customer.address.zip", "customer.address.country", "customer.phone", "items", "items.[]", "items.[].sku", "items.[].quantity", "items.[].unitPrice", "items.[].description", "total", "currency", "channel", "discount", "discount.code", "discount.amount", "attributes", "legacyChannelCode", "placedAt" ]
+  },
+  "ShippingConsumer" : {
+    "G" : [ "orderId", "customer", "customer.address", "customer.address.street", "customer.address.city", "customer.address.zip", "customer.address.country", "items", "items.[]", "items.[].quantity", "channel" ],
+    "mutants" : 63,
+    "mutantsChangingBehavior" : 24,
+    "events" : 40,
+    "baselineCalls" : 34,
+    "paths" : [ "orderId", "customerId", "customer", "customer.id", "customer.name", "customer.email", "customer.address", "customer.address.street", "customer.address.city", "customer.address.zip", "customer.address.country", "customer.phone", "items", "items.[]", "items.[].sku", "items.[].quantity", "items.[].unitPrice", "items.[].description", "total", "currency", "channel", "discount", "discount.code", "discount.amount", "attributes", "legacyChannelCode", "placedAt" ]
+  }
+}
